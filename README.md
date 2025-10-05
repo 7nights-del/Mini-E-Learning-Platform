@@ -1,3 +1,6 @@
+DEPLOYMENT LINK
+https://7nights-del.github.io/Mini-E-Learning-Platform/
+
 # Mini E-Learning Platform Prototype
 
 This is a simple mini e-learning platform prototype built using vanilla HTML, CSS, and JavaScript.
