@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini E-Learning Platform</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="home" class="page">
+    <header class="hero">
+      <img src="src/assets/hero-learning.jpg" alt="Hero Image">
+      <h1>Welcome to Mini E-Learning</h1>
+    </header>
+    <main class="courses-container">
+      <h2>Available Courses</h2>
+      <div id="courses-list" class="courses-grid">
+        <!-- courses will be inserted here -->
+      </div>
+    </main>
+  </div>
+  <div id="course-detail" class="page hidden">
+    <header>
+      <button id="back-btn">Back to Home</button>
+      <h1 id="course-title"></h1>
+    </header>
+    <main>
+      <div class="course-info">
+        <img id="course-image" alt="Course Image">
+        <p id="course-description"></p>
+        <div class="meta">
+          <span id="instructor"></span>
+          <span id="lessons-count"></span>
+          <span id="duration"></span>
+        </div>
+        <div class="progress-container">
+          <label>Progress</label>
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <span id="progress-text"></span>
+        </div>
+      </div>
+      <div class="lessons">
+        <h3>Lessons</h3>
+        <ul id="lessons-list">
+          <!-- lessons -->
+        </ul>
+      </div>
+      <button id="mark-complete-btn">Mark Course as Completed</button>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
